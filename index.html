@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#181b23">
+<title>PyStudio 2.0</title>
+<link rel="icon" href="./assets/python-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+<div id="app">
+<header class="topbar">
+    <button id="explorer-toggle-btn" class="menu-toggle" aria-label="Mở Files">☰</button>
+    <div class="brand">
+        <img class="brand-logo" src="./assets/python-logo.svg" alt="Python">
+        <span class="brand-name">Py<span>Studio</span></span>
+    </div>
+    <div class="top-actions">
+        <button id="account-btn" aria-label="Tài khoản" title="Tài khoản">♙</button>
+        <button id="save-btn" aria-label="Lưu file" title="Lưu">▣</button>
+    </div>
+</header>
+<nav class="toolbar">
+    
+    <button id="run-btn" class="run-btn">▶ Run</button>
+    <button id="stop-btn" disabled>■ Stop</button>
+    <button id="undo-btn" title="Hoàn tác">↶</button>
+    <button id="redo-btn" title="Làm lại">↷</button>
+    <button id="new-file-btn">＋ File</button>
+    <button id="new-folder-btn">＋ Folder</button>
+    <button id="manage-files-btn">☷ Manage</button>
+    <button id="app-builder-btn" class="app-builder-btn">▣ App Builder</button>
+    <button id="extensions-btn">◇ Extensions</button>
+</nav>
+<div id="drawer-backdrop" class="drawer-backdrop"></div>
+<div class="main-layout">
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-heading files-heading">
+            <span>FILES</span>
+            <div class="files-heading-actions">
+                <button id="files-search-btn" title="Tìm file">⌕</button>
+                <button id="files-new-file-btn" title="Tạo file">＋</button>
+                <button id="files-new-folder-btn" title="Tạo thư mục">▱</button>
+                <button id="files-more-btn" title="Thêm">•••</button>
+            </div>
+        </div>
+        <input id="files-search" class="files-search" type="search" placeholder="Tìm file hoặc thư mục..." hidden>
+        <div id="project-list"></div>
+        <button id="new-project-btn" class="side-action">＋ New project</button>
+    </aside>
+    <main class="workspace">
+        <div class="tabs" id="tabs"></div>
+        <div id="editor"></div>
+        <div class="terminal" id="terminal">
+            <div class="terminal-heading">
+                <span>TERMINAL</span>
+                <div class="terminal-actions">
+                    <button id="terminal-toggle-btn" aria-label="Thu gọn Terminal">⌄</button>
+                    <button id="clear-btn">Clear</button>
+                </div>
+            </div>
+            <div id="terminal-output" aria-live="polite"></div>
+        </div>
+    </main>
+</div>
+<footer class="statusbar">
+    <span id="language-status">Python</span>
+    <span id="cursor-status">Ln 1, Col 1</span>
+    <span id="runtime-status">Runtime: Loading</span>
+</footer>
+</div>
+<div id="modal-root"></div>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>
