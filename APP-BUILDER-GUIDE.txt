@@ -1,0 +1,16 @@
+PyStudio 2.0 — App Builder
+
+1. Open a project in PyStudio and press “App Builder”.
+2. Set the app name, short name, version, orientation and colors.
+3. Fixed App Layout is selected by default. It locks the outer page to the viewport, applies safe-area insets and keeps scrolling inside content regions. Responsive is available as an alternative.
+4. Press “Đóng gói PWA ZIP”.
+5. Extract the ZIP and deploy its contents to an HTTPS host. Service workers do not run from file://.
+6. Android: open the deployed site in a browser that supports PWA installation and use its install option.
+7. iPhone/iPad: open the deployed site in Safari, tap Share, then Add to Home Screen.
+
+The exported ZIP is a Progressive Web App source package. It is not an APK/AAB or IPA. Android native packages require an Android build toolchain; iOS IPA requires Xcode-compatible build and Apple signing/provisioning.
+
+Undo / Redo
+- Toolbar buttons ↶ and ↷.
+- Keyboard shortcuts: Ctrl/Cmd+Z and Ctrl/Cmd+Shift+Z (depending on keyboard/browser mapping).
+- Each open file retains its own CodeMirror history while switching between files.
